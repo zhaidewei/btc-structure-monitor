@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:39:31.116665+00:00",
+  "generated_at": "2026-11-29T08:49:03.410959+00:00",
   "strategy": {
     "name": "P1 / SMA35 / SMA300",
     "short_window": 35,
@@ -11,9 +11,9 @@
   "signal": {
     "as_of": "2026-11-28",
     "signal": "BTC",
-    "short_sma": 63336.81857142857,
-    "long_sma": 62397.5929,
-    "gap_pct": 1.5052274098678708,
+    "short_sma": 63337.186285714284,
+    "long_sma": 62397.99923333333,
+    "gap_pct": 1.5051557164019513,
     "last_price": 54274.36,
     "watch_band": true,
     "crossover": null,

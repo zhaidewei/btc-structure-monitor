@@ -23110,5 +23110,13 @@
     "long_sma": 62398.0,
     "signal": "BTC",
     "crossover": null
+  },
+  {
+    "date": "2026-11-29",
+    "price": 54831.0,
+    "short_sma": 62865.09,
+    "long_sma": 62358.38,
+    "signal": "BTC",
+    "crossover": null
   }
 ]

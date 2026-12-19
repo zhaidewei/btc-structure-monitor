@@ -23262,5 +23262,13 @@
     "long_sma": 61576.82,
     "signal": "CASH",
     "crossover": null
+  },
+  {
+    "date": "2026-12-18",
+    "price": 42860.0,
+    "short_sma": 50128.96,
+    "long_sma": 61527.36,
+    "signal": "CASH",
+    "crossover": null
   }
 ]

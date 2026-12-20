@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:16:30.411882+00:00",
+  "generated_at": "2026-12-20T05:15:25.373264+00:00",
   "strategy": {
     "name": "P1 / SMA35 / SMA300",
     "short_window": 35,
@@ -9,12 +9,12 @@
     "quote_currency": "EUR"
   },
   "signal": {
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-19",
     "signal": "CASH",
-    "short_sma": 50128.96457142857,
-    "long_sma": 61527.35859999999,
-    "gap_pct": -18.525732760078895,
-    "last_price": 42860.0,
+    "short_sma": 49723.508,
+    "long_sma": 61483.82426666667,
+    "gap_pct": -19.12749638939181,
+    "last_price": 44100.56,
     "watch_band": false,
     "crossover": null,
     "crossover_count_12m": 2,
@@ -23,10 +23,10 @@
   "data_health": {
     "status": "ok",
     "primary": "Coinbase BTC-EUR",
-    "primary_as_of": "2026-12-18",
+    "primary_as_of": "2026-12-19",
     "validation": "BTC-EUR",
-    "validation_as_of": "2026-12-18",
-    "validation_price": 42847.0,
-    "divergence_pct": 0.03034051392163395
+    "validation_as_of": "2026-12-19",
+    "validation_price": 44118.5,
+    "divergence_pct": 0.040663213844538415
   }
 }
